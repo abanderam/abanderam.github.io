@@ -29,3 +29,4 @@ Asignatura del primer cuatrimestre del primer curso del Grado en Edificación.
 **Recursos**
 
 - [Parcial 1 resuelto con GeoGebra · Grupo 3, evaluación continua 2026](/files/Libro_GeoGebra_MAEI_G3_P1_2627.html)
+- [Rúbrica de corrección del Parcial 2 · Grupo 3, evaluación continua 2026](/files/Rubrica_MAEI_G3_P2_2627.pdf)
